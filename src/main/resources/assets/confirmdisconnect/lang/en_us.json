@@ -18,5 +18,6 @@
   "confirm-disconnect.are-you-sure-discrete": "§cAre you sure?",
   "confirm-disconnect.back": "Back",
   "confirm-disconnect.quit-local": "Quit",
-  "confirm-disconnect.disconnect-multiplayer": "Disconnect"
+  "confirm-disconnect.disconnect-multiplayer": "Disconnect",
+  "confirm-disconnect.main-toggle": "Main Toggle"
 }
