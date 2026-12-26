@@ -6,7 +6,7 @@ import org.polyfrost.oneconfig.api.config.v1.annotations.Switch;
 public class ConfirmDisconnectConfig extends Config {
 
     public static final ConfirmDisconnectConfig INSTANCE = new ConfirmDisconnectConfig();
-    @Switch(title = "Main Toggle")
+    @Switch(title = "confirm-disconnect.main-toggle")
     public boolean mainToggle = false;
 
     public ConfirmDisconnectConfig() {
